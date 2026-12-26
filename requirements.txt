@@ -1,5 +1,7 @@
 streamlit==1.32.2
 pandas==2.2.1
+# Streamlit pulls pyarrow; 26+ requires NumPy 2.x, but this pin set stays on NumPy 1.26.
+pyarrow>=14.0.1,<26
 openpyxl==3.1.2
 pypdf>=5.0.0
 # ML intelligence layer (src/ml/). Lower bounds only, so they do not conflict
